@@ -1,18 +1,18 @@
-# 💳 Interactive Card Form App
+#  Interactive Card Form App
 
 A responsive React app that allows users to input and preview credit card details in real-time. Built with modern form validation, live card preview, and a clean user experience using Tailwind CSS.
 
-## 🚀 Features
+##  Features
 
-- 🎨 Live preview of a credit card (front and back) as users type
-- ✅ Form validation using `react-hook-form`
-- 🔒 Custom validations for card number, expiry date, and CVC
-- 📱 Responsive design optimized for both mobile and desktop
-- 🔁 Redirect to a success screen after valid form submission
-- ✨ Tailwind CSS for styling and layout
-- 🌐 React Router for navigation between pages
+-  Live preview of a credit card (front and back) as users type
+-  Form validation using `react-hook-form`
+-  Custom validations for card number, expiry date, and CVC
+-  Responsive design optimized for both mobile and desktop
+-  Redirect to a success screen after valid form submission
+-  Tailwind CSS for styling and layout
+-  React Router for navigation between pages
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 src/
@@ -25,14 +25,14 @@ src/
 |___global.css
 ```
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **React 18+**
 - **React Router**
 - **React Hook Form**
 - **Tailwind CSS**
 
-## 📦 Installation
+##  Installation
 
 1. **Clone the repository:**
    ```bash
@@ -61,7 +61,7 @@ src/
 - **Expiry Year:** Required
 - **CVC:** Must be exactly 3 digits
 
-## 🧪 How It Works
+##  How It Works
 
 1. Users fill out the credit card form.
 2. Input is instantly reflected in a stylized card preview.
@@ -75,6 +75,6 @@ src/
 
 This project is open-source and available under the [MIT License](LICENSE).
 
-## ✍️ Author
+##  Author
 
 Developed by **[Ruth Okwuokenye]**
